@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Professional psychometric testing services for Australian businesses. Science-backed assessments for hiring, development, and team optimisation. Book a demo today.">
+    <meta name="keywords" content="psychometric testing Australia, HR assessment tools, employee aptitude test, leadership potential, cognitive ability test, personality test for hiring">
+    <meta name="author" content="Psychometric Testing Australia">
+    <meta name="robots" content="index, follow">
+    <title>Psychometric Testing Australia | Science-Backed Hiring Assessments</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 (Free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #212529;
+            background: #FFFFFF;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* Color Variables */
+        :root {
+            --primary: #0F3B5C;
+            --secondary: #2C7DA0;
+            --accent: #00B4D8;
+            --neutral-1: #F8F9FA;
+            --neutral-2: #E9ECEF;
+            --text-dark: #212529;
+            --text-light: #6C757D;
+            --success: #20C997;
+            --warning: #FFC107;
+            --danger: #DC3545;
+        }
+
+        /* Utility Classes */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-sm {
+            padding: 48px 0;
+        }
+
+        .bg-light {
+            background: var(--neutral-1);
+        }
+
+        .bg-white {
+            background: white;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            color: var(--primary);
+        }
+
+        h1 { font-size: 56px; letter-spacing: -0.02em; }
+        h2 { font-size: 40px; letter-spacing: -0.01em; }
+        h3 { font-size: 28px; }
+        h4 { font-size: 22px; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 36px; }
+            h2 { font-size: 28px; }
+            h3 { font-size: 22px; }
+            .section { padding: 48px 0; }
+        }
+
+        p {
+            color: var(--text-light);
+            margin-bottom: 16px;
+            font-size: 16px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-size: 16px;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--secondary);
+            border: 2px solid var(--secondary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--secondary);
+            color: white;
+        }
+
+        .btn-accent {
+            background: var(--accent);
+            color: white;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 24px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 1024px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                background: white;
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            .nav-links.active {
+                display: flex;
+            }
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+        }
+
+        /* Grid */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 100px 0;
+        }
+
+        .hero h1, .hero p {
+            color: white;
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 32px;
+            padding: 32px 0;
+            background: var(--neutral-1);
+        }
+
+        .trust-bar img {
+            height: 40px;
+            opacity: 0.6;
+        }
+
+        /* Test Card */
+        .test-card {
+            text-align: center;
+        }
+
+        .test-card i {
+            font-size: 48px;
+            color: var(--secondary);
+            margin-bottom: 16px;
+        }
+
+        /* Pricing */
+        .pricing-card {
+            text-align: center;
+        }
+
+        .price {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 16px 0;
+        }
+
+        /* Forms */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary);
+            color: white;
+            padding: 48px 0 24px;
+        }
+
+        .footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* FAQ Accordion */
+        .faq-item {
+            margin-bottom: 16px;
+            border: 1px solid var(--neutral-2);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px;
+            background: var(--neutral-1);
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 20px;
+            max-height: 200px;
+        }
+
+        /* Dashboard Preview */
+        .dashboard-preview {
+            background: var(--neutral-2);
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate {
+            animation: fadeInUp 0.6s ease-out;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#" class="logo">Psych<span>Metric</span>.au</a>
+        <div class="mobile-menu-btn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#case-studies">Case Studies</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+            <a href="#book-demo" class="btn btn-primary" style="padding: 8px 20px;">Book Demo</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Home Section -->
+<section id="home" class="hero">
+    <div class="container">
+        <h1>Hire Smarter with Science-Backed Psychometric Testing</h1>
+        <p style="font-size: 20px; margin-bottom: 32px;">Trusted by 500+ Australian businesses. Predict job performance with 89% accuracy.</p>
+        <a href="#book-demo" class="btn btn-accent" style="margin-right: 16px;">Book a Free Demo →</a>
+        <a href="#how-it-works" class="btn btn-secondary" style="background: rgba(255,255,255,0.2); border-color: white;">How It Works</a>
+    </div>
+</section>
+
+<!-- Trust Bar -->
+<div class="trust-bar">
+    <div style="font-weight: 600; color: var(--text-light);">Trusted by:</div>
+    <i class="fab fa-atlassian" style="font-size: 32px; color: var(--text-light);"></i>
+    <i class="fab fa-canva" style="font-size: 32px; color: var(--text-light);"></i>
+    <span style="font-weight: 700;">Woolworths</span>
+    <span style="font-weight: 700;">SEEK</span>
+    <span style="font-weight: 700;">Commonwealth Bank</span>
+</div>
+
+<!-- About Section -->
+<section id="about" class="section">
+    <div class="container">
+        <div class="grid-2">
+            <div>
+                <h2>About Psychometric Testing Australia</h2>
+                <p>Founded in 2018, we've helped over 500 Australian organisations reduce hiring bias, improve retention, and build high-performing teams through science-backed assessments.</p>
+                <p>Our team of industrial psychologists and data scientists ensures every test is validated, fair, and predictive of real job performance.</p>
+                <p><strong>Our mission:</strong> Make evidence-based hiring accessible to every Australian business.</p>
+            </div>
+            <div>
+                <div class="dashboard-preview">
+                    <i class="fas fa-chart-line" style="font-size: 64px; color: var(--secondary);"></i>
+                    <h3>89%</h3>
+                    <p>Prediction accuracy for job performance</p>
+                    <hr style="margin: 20px 0;">
+                    <h3>500+</h3>
+                    <p>Australian clients</p>
+                    <hr style="margin: 20px 0;">
+                    <h3>98%</h3>
+                    <p>Client satisfaction rate</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Overview -->
+<section id="services" class="section bg-light">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 48px;">Our Psychometric Tests</h2>
+        <div class="grid-3">
+            <div class="card test-card">
+                <i class="fas fa-brain"></i>
+                <h3>Aptitude Test</h3>
+                <p>Numerical, verbal, and abstract reasoning. Best for graduate and technical roles.</p>
+                <a href="#" style="color: var(--secondary);">Learn more →</a>
+            </div>
+            <div class="card test-card">
+                <i class="fas fa-smile"></i>
+                <h3>Personality Test</h3>
+                <p>Big Five framework. Culture fit, team dynamics, and leadership potential.</p>
+                <a href="#" style="color: var(--secondary);">Learn more →</a>
+            </div>
+            <div class="card test-card">
+                <i class="fas fa-microchip"></i>
+                <h3>Cognitive Test</h3>
+                <p>Processing speed, memory, and problem-solving. Predicts learning agility.</p>
+                <a href="#" style="color: var(--secondary);">Learn more →</a>
+            </div>
+            <div class="card test-card">
+                <i class="fas fa-heart"></i>
+                <h3>Emotional Intelligence</h3>
+                <p>Self-awareness, empathy, and relationship management. Ideal for leaders.</p>
+                <a href="#" style="color: var(--secondary);">Learn more →</a>
+            </div>
+            <div class="card test-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Leadership Test</h3>
+                <p>Decision-making, influence, and strategic thinking. Identify future executives.</p>
+                <a href="#" style="color: var(--secondary);">Learn more →</a>
+            </div>
+            <div class="card test-card">
+                <i class="fas fa-briefcase"></i>
+                <h3>Career Fit Test</h3>
+                <p>Match candidates to roles based on interests and values. Reduce turnover.</p>
+                <a href="#" style="color: var(--secondary);">Learn more →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works -->
+<section id="how-it-works" class="section">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 48px;">How It Works</h2>
+        <div class="grid-3">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 48px; font-weight: 800; color: var(--accent);">1</div>
+                <h3>Choose Your Tests</h3>
+                <p>Select from 12+ validated assessments based on your hiring needs.</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 48px; font-weight: 800; color: var(--accent);">2</div>
+                <h3>Send Invitations</h3>
+                <p>One-click invites to candidates. They complete tests in 15-30 minutes.</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 48px; font-weight: 800; color: var(--accent);">3</div>
+                <h3>Get Instant Reports</h3>
+                <p>Compare candidates, identify red flags, and make data-driven decisions.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing" class="section bg-light">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 16px;">Simple, Transparent Pricing</h2>
+        <p style="text-align: center; margin-bottom: 48px;">No hidden fees. Cancel anytime.</p>
+        <div class="grid-3">
+            <div class="pricing-card card">
+                <h3>Starter</h3>
+                <div class="price">$199<span style="font-size: 16px;">/mo</span></div>
+                <p>50 tests per month</p>
+                <p>PDF reports</p>
+                <p>Email support</p>
+                <a href="#book-demo" class="btn btn-secondary" style="margin-top: 20px;">Get Started</a>
+            </div>
+            <div class="pricing-card card" style="border: 2px solid var(--accent);">
+                <h3>Professional</h3>
+                <div class="price">$499<span style="font-size: 16px;">/mo</span></div>
+                <p>200 tests per month</p>
+                <p>PDF + API access</p>
+                <p>Priority support</p>
+                <a href="#book-demo" class="btn btn-primary" style="margin-top: 20px;">Most Popular</a>
+            </div>
+            <div class="pricing-card card">
+                <h3>Enterprise</h3>
+                <div class="price">Custom</div>
+                <p>Unlimited tests</p>
+                <p>White-label reports</p>
+                <p>Dedicated account manager</p>
+                <a href="#contact" class="btn btn-secondary" style="margin-top: 20px;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Results Dashboard Overview -->
+<section class="section">
+    <div class="container">
+        <div class="grid-2">
+            <div>
+                <h2>One Dashboard. Full Talent Visibility.</h2>
+                <p>Compare candidates across 12 traits. Spot flight risks. Build high-performing teams.</p>
+                <ul style="margin-bottom: 24px;">
+                    <li><i class="fas fa-check-circle" style="color: var(--success);"></i> Real-time candidate comparisons</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--success);"></i> Risk flags for turnover potential</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--success);"></i> Team averages & benchmarks</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--success);"></i> Export to CSV/PDF</li>
+                </ul>
+                <a href="#book-demo" class="btn btn-primary">See Live Demo →</a>
+            </div>
+            <div class="dashboard-preview">
+                <i class="fas fa-chart-pie" style="font-size: 80px; color: var(--secondary);"></i>
+                <p style="margin-top: 20px;">Interactive Dashboard Mockup</p>
+                <div style="background: white; padding: 20px; border-radius: 8px;">
+                    <div style="height: 4px; background: var(--success); width: 78%; margin: 10px 0;"></div>
+                    <div style="height: 4px; background: var(--warning); width: 62%; margin: 10px 0;"></div>
+                    <div style="height: 4px; background: var(--secondary); width: 91%; margin: 10px 0;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Case Studies -->
+<section id="case-studies" class="section bg-light">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 48px;">Success Stories</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Woodside Energy</h3>
+                <p><strong>Challenge:</strong> High turnover in technical roles</p>
+                <p><strong>Solution:</strong> Cognitive & aptitude testing</p>
+                <p><strong>Result:</strong> 43% reduction in mis-hires, $2.1M saved annually</p>
+                <i class="fas fa-quote-left" style="color: var(--secondary); margin-top: 16px;"></i>
+                <p>"Psychometric testing transformed our hiring process. We've never had better quality candidates."</p>
+            </div>
+            <div class="card">
+                <h3>Atlassian</h3>
+                <p><strong>Challenge:</strong> Scaling engineering teams fast</p>
+                <p><strong>Solution:</strong> Personality & cognitive assessments</p>
+                <p><strong>Result:</strong> 56% faster time-to-hire, 34% better retention</p>
+                <i class="fas fa-quote-left" style="color: var(--secondary); margin-top: 16px;"></i>
+                <p>"The predictive accuracy is incredible. We use it for every technical hire now."</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials" class="section">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 48px;">What Our Clients Say</h2>
+        <div class="grid-3">
+            <div class="card">
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <p style="margin-top: 16px;">"Best HR investment we've made. The dashboard is intuitive and the insights are spot-on."</p>
+                <h4>Sarah Chen</h4>
+                <p>HR Director, Canva</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <p style="margin-top: 16px;">"Reduced our mis-hires by 60% in the first year. The ROI has been phenomenal."</p>
+                <h4>Michael Thompson</h4>
+                <p>Talent Lead, Woolworths</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <i class="fas fa-star" style="color: gold;"></i>
+                <p style="margin-top: 16px;">"The leadership assessment identified our next CEO. Incredible accuracy."</p>
+                <h4>David Wilson</h4>
+                <p>CEO, Healthcare Australia</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section id="faq" class="section bg-light">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 48px;">Frequently Asked Questions</h2>
+        <div class="faq-item" onclick="this.classList.toggle('active')">
+            <div class="faq-question">How long does each test take?</div>
+            <div class="faq-answer">Most tests take 15-30 minutes. Personality tests are 15 minutes, cognitive tests are 20 minutes, and leadership assessments take 30 minutes.</div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('active')">
+            <div class="faq-question">Are the tests scientifically validated?</div>
+            <div class="faq-answer">Yes. All our tests are developed by industrial psychologists and validated against job performance data. We maintain 89% predictive accuracy.</div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('active')">
+            <div class="faq-question">Do you offer a free trial?</div>
+            <div class="faq-answer">Absolutely. We offer a 14-day free trial with 50 test credits. No credit card required.</div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('active')">
+            <div class="faq-question">Can I white-label the reports?</div>
+            <div class="faq-answer">Yes, enterprise clients can white-label all reports with their own branding and logo.</div>
+        </div>
+    </div>
+</section>
+
+<!-- Blog Section -->
+<section id="blog" class="section">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 48px;">Latest Insights</h2>
+        <div class="grid-3">
+            <div class="card">
+                <i class="fas fa-newspaper" style="font-size: 32px; color: var(--secondary);"></i>
+                <h3>How to Reduce Hiring Bias</h3>
+                <p>Learn how structured assessments can eliminate unconscious bias in recruitment.</p>
+                <a href="#" style="color: var(--secondary);">Read more →</a>
+            </div>
+            <div class="card">
+                <i class="fas fa-chart-line" style="font-size: 32px; color: var(--secondary);"></i>
+                <h3>The ROI of Psychometric Testing</h3>
+                <p>Case study: How one company saved $2.1M by reducing mis-hires.</p>
+                <a href="#" style="color: var(--secondary);">Read more →</a>
+            </div>
+            <div class="card">
+                <i class="fas fa-users" style="font-size: 32px; color: var(--secondary);"></i>
+                <h3>Building High-Performing Teams</h3>
+                <p>Using personality data to optimise team composition and dynamics.</p>
+                <a href="#" style="color: var(--secondary);">Read more →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Industries -->
+<section id="industries" class="section bg-light">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 48px;">Industries We Serve</h2>
+        <div class="grid-3">
+            <div class="card" style="text-align: center;">
+                <i class="fas fa-chart-line"></i>
+                <h3>Finance & Banking</h3>
+                <p>Risk assessment, analytical thinking, compliance mindset</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <i class="fas fa-code"></i>
+                <h3>Technology</h3>
+                <p>Cognitive agility, problem-solving, team collaboration</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <i class="fas fa-stethoscope"></i>
+                <h3>Healthcare</h3>
+                <p>Empathy, stress tolerance, attention to detail</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Demo Booking Form -->
+<section id="book-demo" class="section">
+    <div class="container">
+        <div class="grid-2">
+            <div>
+                <h2>Book a Free Demo</h2>
+                <p>See how our platform works. Get a personalised walkthrough from our team.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle" style="color: var(--success);"></i> 30-minute personalised demo</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--success);"></i> See live reports and dashboard</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--success);"></i> Get custom pricing</li>
+                </ul>
+            </div>
+            <div>
+                <form id="demoForm" onsubmit="event.preventDefault(); alert('Thank you! We\'ll contact you within 24 hours.'); this.reset();">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Work Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Company Name" required>
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option>Team size: 1-10</option>
+                            <option>11-50</option>
+                            <option>51-200</option>
+                            <option>201-500</option>
+                            <option>500+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option>Testing goal: Hiring</option>
+                            <option>Development</option>
+                            <option>Succession planning</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Schedule Demo →</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section bg-light">
+    <div class="container">
+        <div class="grid-2">
+            <div>
+                <h2>Get in Touch</h2>
+                <p><i class="fas fa-envelope"></i> hello@psychmetric.au</p>
+                <p><i class="fas fa-phone"></i> 1300 123 456</p>
+                <p><i class="fas fa-map-marker-alt"></i> Level 12, 123 Pitt Street, Sydney NSW 2000</p>
+                <p><i class="fab fa-linkedin"></i> /company/psychometric-australia</p>
+            </div>
+            <div>
+                <form onsubmit="event.preventDefault(); alert('Message sent! We\'ll reply within 1 business day.'); this.reset();">
+                    <div class="form-group">
+                        <input type="text" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Resources -->
+<section class="section">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 48px;">Free Resources</h2>
+        <div class="grid-3">
+            <div class="card">
+                <i class="fas fa-download"></i>
+                <h3>Hiring Guide 2025</h3>
+                <p>Download our free guide to evidence-based recruitment.</p>
+                <a href="#" class="btn btn-secondary" style="margin-top: 16px;">Download PDF</a>
+            </div>
+            <div class="card">
+                <i class="fas fa-chart-bar"></i>
+                <h3>Benchmark Report</h3>
+                <p>Industry benchmarks for 20+ job roles.</p>
+                <a href="#" class="btn btn-secondary" style="margin-top: 16px;">Download PDF</a>
+            </div>
+            <div class="card">
+                <i class="fas fa-video"></i>
+                <h3>Webinar: Hiring Smarter</h3>
+                <p>Watch our on-demand webinar.</p>
+                <a href="#" class="btn btn-secondary" style="margin-top: 16px;">Watch Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Careers -->
+<section id="careers" class="section bg-light">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 16px;">Join Our Team</h2>
+        <p style="text-align: center; margin-bottom: 32px;">We're hiring! Help us revolutionise hiring in Australia.</p>
+        <div class="grid-2" style="max-width: 800px; margin: 0 auto;">
+            <div class="card">
+                <h3>Industrial Psychologist</h3>
+                <p>Full-time · Sydney or Remote</p>
+                <a href="#contact" class="btn btn-secondary">Apply Now</a>
+            </div>
+            <div class="card">
+                <h3>Full Stack Developer</h3>
+                <p>Full-time · Remote Australia</p>
+                <a href="#contact" class="btn btn-secondary">Apply Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="grid-3" style="align-items: start;">
+            <div>
+                <h3 style="color: white;">PsychMetric.au</h3>
+                <p>Science-backed hiring assessments for Australian businesses.</p>
+            </div>
+            <div>
+                <h4 style="color: white;">Quick Links</h4>
+                <p><a href="#privacy">Privacy Policy</a></p>
+                <p><a href="#terms">Terms of Service</a></p>
+                <p><a href="#faq">FAQ</a></p>
+                <p><a href="#careers">Careers</a></p>
+            </div>
+            <div>
+                <h4 style="color: white;">Legal</h4>
+                <p id="privacy"><strong>Privacy Policy:</strong> We protect your data. Never shared with third parties.</p>
+                <p id="terms"><strong>Terms:</strong> 14-day free trial. Month-to-month billing. Cancel anytime.</p>
+            </div>
+        </div>
+        <hr style="margin: 32px 0; border-color: rgba(255,255,255,0.2);">
+        <p style="text-align: center; color: rgba(255,255,255,0.7);">© 2025 Psychometric Testing Australia. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    function toggleMenu() {
+        const nav = document.getElementById('navLinks');
+        nav.classList.toggle('active');
+    }
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+                if (window.innerWidth <= 1024) {
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            }
+        });
+    });
+
+    // Add animation on scroll
+    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.card, .pricing-card, .faq-item').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
